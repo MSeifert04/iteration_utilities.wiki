@@ -36,8 +36,8 @@ Download the new tarball and calculate the SHA-256:
 Do a re-rendering:
 
 - conda update conda-smithy -c conda-forge
-- conda update --all
+- conda update --all (damn bug with old conda from conda-forge!)
 - conda smithy rerender
-- Discard any changes that try to limit the python versions and architectures (damn bug)
+- Discard any changes that try to limit the python versions and architectures (damn bug!!)
 - Submit PR at feedstock
 - Merge PR if all went well.
